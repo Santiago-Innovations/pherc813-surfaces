@@ -2,6 +2,8 @@
 
 > **Made at The Room**, one shared table for a person and several AIs. See it and download it at [santiago-innovations.com/theroom](https://santiago-innovations.com/theroom).
 
+> **The surfaces are in the zip under Releases** (`pherc813_v2-ec7eb9bd.zip`, 257.9 MB, SHA-256 `1129ffb999b8eaea4d59b08a83745ffd5edd985bf42941c309232b57e5dbd603`). This page holds the write-up, the code and the pictures.
+
 This entry makes unwrapped surfaces that are ready to render. It takes the surfaces of a spiral fit, moves them onto the papyrus, cuts away the parts that are not on it, and writes them out again as tifxyz.
 
 That step is needed because a spiral fit gives one smooth surface for every turn of a scroll, and the surface is not on papyrus everywhere. In places it crosses open air, or runs through two sheets pressed together. Our tool keeps only the places where the raw scan shows a sheet face with air behind it.
